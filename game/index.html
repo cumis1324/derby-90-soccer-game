@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derby 90 — 5-a-side Soccer</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0a0f1e; color: #f8fafc; font-family: system-ui, -apple-system, sans-serif; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 18px 12px; }
+  #hud { width: 1008px; max-width: 100%; display: flex; align-items: center; justify-content: space-between; background: #111827; border: 1px solid #1f2937; border-radius: 10px; padding: 10px 18px; margin-bottom: 10px; }
+  #hud .team { font-weight: 800; font-size: 20px; letter-spacing: 1px; }
+  #hud .home { color: #60a5fa; }
+  #hud .away { color: #f87171; }
+  #hud-score { font-weight: 900; font-size: 30px; font-variant-numeric: tabular-nums; }
+  #hud-clock { font-weight: 700; font-size: 20px; font-variant-numeric: tabular-nums; background: #0f172a; border: 1px solid #334155; border-radius: 6px; padding: 4px 10px; }
+  #hud .title { font-size: 13px; color: #94a3b8; letter-spacing: 2px; }
+  canvas { border-radius: 10px; box-shadow: 0 12px 40px rgba(0,0,0,0.5); max-width: 100%; height: auto; background: #14532d; }
+  #help { margin-top: 10px; font-size: 14px; color: #94a3b8; text-align: center; line-height: 1.7; }
+  #help b { color: #e2e8f0; }
+</style>
+</head>
+<body>
+  <div id="hud">
+    <span class="team home">BIRU</span>
+    <span id="hud-score">0 – 0</span>
+    <span class="team away">MERAH</span>
+    <span id="hud-clock">00:00</span>
+    <span class="title">DERBY 90</span>
+  </div>
+  <canvas id="game" width="1008" height="648"></canvas>
+  <div id="help">
+    <b>WASD / Arrows</b> move &nbsp;·&nbsp; <b>SPACE</b> hold to charge a shot &nbsp;·&nbsp; <b>X</b> pass &nbsp;·&nbsp; <b>SHIFT</b> sprint (stamina) &nbsp;·&nbsp; <b>CLICK</b> shoot at cursor<br>
+    90-second match + golden-goal overtime &nbsp;·&nbsp; <b>1 / 2 / 3</b> difficulty &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart after full time
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
